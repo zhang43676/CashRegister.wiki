@@ -1,0 +1,1 @@
+This is a simple cash register to demo oop concept. I wrote this for interview. Need some further improvement of structure in future.
